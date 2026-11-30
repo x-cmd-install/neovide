@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 12357734,
       "digest": "sha256:290dc7c4a8f4c0d9acf5846b4c63ad9ab088d8619ff3cf09484156f0424710ef",
-      "download_count": 490,
+      "download_count": 1154,
       "created_at": "2026-11-28T12:26:29Z",
       "updated_at": "2026-11-28T12:26:35Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/Neovide-aarch64-apple-darwin.dmg"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 13501197,
       "digest": "sha256:f6a941d88979a84890a2b39a6877437b232ee80d2fccc51ae4f78f1c9cdc6c24",
-      "download_count": 18,
+      "download_count": 43,
       "created_at": "2026-11-28T12:26:29Z",
       "updated_at": "2026-11-28T12:26:38Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/neovide-linux-x86_64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 12733283,
       "digest": "sha256:d9a62ffcf17580e254d889a7b188d7dc7df29370b6b5d995a9b780f9332f563d",
-      "download_count": 235,
+      "download_count": 529,
       "created_at": "2026-11-28T12:26:29Z",
       "updated_at": "2026-11-28T12:26:34Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/neovide-windows-x86_64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 12800539,
       "digest": "sha256:25492df98348609093269b1999d5993f25a05b8815cd2ed6a313733e36185be9",
-      "download_count": 78,
+      "download_count": 142,
       "created_at": "2026-11-28T12:26:29Z",
       "updated_at": "2026-11-28T12:26:34Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/Neovide-x86_64-apple-darwin.dmg"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 13511160,
       "digest": "sha256:972d14cebf7560c3473eae94c1f6ec6d01a5d7dfc4b0e5b2aa15bd70ce14eb6b",
-      "download_count": 43,
+      "download_count": 82,
       "created_at": "2026-11-28T12:26:28Z",
       "updated_at": "2026-11-28T12:26:35Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/neovide.AppImage"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 46389,
       "digest": "sha256:e283eddeb7d08da66505ab62b8a3137baa7edd0a43f921de75d854d904bf1af0",
-      "download_count": 34,
+      "download_count": 68,
       "created_at": "2026-11-28T12:26:34Z",
       "updated_at": "2026-11-28T12:26:34Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/neovide.AppImage.zsync"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 13066240,
       "digest": "sha256:5a96379380603a3a72c9115189f84498e10356056f280b9aa5ec7eb527296533",
-      "download_count": 246,
+      "download_count": 588,
       "created_at": "2026-11-28T12:26:35Z",
       "updated_at": "2026-11-28T12:26:36Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.5/neovide.msi"
@@ -292,5 +292,17 @@
   "tarball_url": "https://api.github.com/repos/neovide/neovide/tarball/0.17.5",
   "zipball_url": "https://api.github.com/repos/neovide/neovide/zipball/0.17.5",
   "body": "<h2 align=\"center\">What's Changed</h2>\r\n\r\n<p align=\"center\">The switcher has now an opt-in <a href=\"https://neovide.dev/configuration.html#macos-multi-window-editors\" target=\"_blank\">liquid glass</a> effect on macOS to follow the transparency/blur appearance besides the standard one.</p>\r\n\r\n<div align=\"center\">\r\n    <video src=\"https://github.com/user-attachments/assets/a4cc4b95-7397-4363-b1d9-f994fca096e6\" width=\"600\" controls></video>\r\n</div>\r\n\r\n\r\n\r\n\r\n* ci: installing LLVM 22 as a temporary workaround by @falcucci in https://github.com/neovide/neovide/pull/3654\r\n* feat: add liquid glass to the macOS 26+ switcher by @falcucci in https://github.com/neovide/neovide/pull/3653\r\n* fix: make macOS switcher glass opt-in by @falcucci in https://github.com/neovide/neovide/pull/3655\r\n* fix: match neovim background into the macOS system tab by @falcucci in https://github.com/neovide/neovide/pull/3656\r\n\r\n\r\nNeovide will always be free and open-source.\r\n\r\n[Sponsorship](https://github.com/sponsors/neovide) is highly appreciated.\r\n\r\n**Full Changelog**: https://github.com/neovide/neovide/compare/0.17.4...0.17.5",
+  "reactions": {
+    "url": "https://api.github.com/repos/neovide/neovide/releases/461542339/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 1
+  },
   "mentions_count": 1
 }
