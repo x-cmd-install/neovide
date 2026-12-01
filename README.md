@@ -32,40 +32,40 @@ Total: **36,158** lines of code across **141** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `nightly` (2026-11-28)
-- **Last commit**: 2026-11-28
+- **Latest**: `0.17.6` (2026-12-01)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 15,313 · **Forks**: 649 · **Open issues**: 2,233 · **Contributors**: 232
+- **Stars**: 15,314 · **Forks**: 648 · **Open issues**: 2,234 · **Contributors**: 232
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 922 · **Open PRs**: 25 · **Closed issues**: 1979 · **Open issues**: 254 · **Commits**: 1640
+- **Releases**: 40 · **Merged PRs**: 924 · **Open PRs**: 25 · **Closed issues**: 1979 · **Open issues**: 255 · **Commits**: 1642
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 7 | 23 | 2 | 8 | 4 | 14 |
-| last60d | 2026-10-01 | 7 | 54 | 3 | 11 | 7 | 58 |
-| 90d | 2026-09-01 | 7 | 56 | 3 | 18 | 10 | 60 |
-| last180d | 2026-06-03 | 7 | 71 | 9 | 31 | 23 | 71 |
-| 360d | 2025-12-05 | 10 | 179 | 13 | 73 | 47 | 182 |
-| last720d | 2024-12-10 | 15 | 312 | 19 | 214 | 124 | 325 |
+| 30d | 2026-11-01 | 6 | 25 | 2 | 7 | 5 | 16 |
+| last60d | 2026-10-02 | 8 | 56 | 3 | 11 | 8 | 60 |
+| 90d | 2026-09-02 | 8 | 58 | 3 | 18 | 11 | 62 |
+| last180d | 2026-06-04 | 8 | 73 | 9 | 31 | 24 | 73 |
+| 360d | 2025-12-06 | 11 | 181 | 13 | 73 | 48 | 184 |
+| last720d | 2024-12-11 | 16 | 314 | 19 | 214 | 125 | 327 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [Neovide-aarch64-apple-darwin.dmg](https://github.com/neovide/neovide/releases/download/0.17.5/Neovide-aarch64-apple-darwin.dmg) | 11.8 MiB | `native/darwin/arm64` |
-| [neovide-linux-x86_64.tar.gz](https://github.com/neovide/neovide/releases/download/0.17.5/neovide-linux-x86_64.tar.gz) | 12.9 MiB | `native/linux/x64` |
-| [neovide-windows-x86_64.zip](https://github.com/neovide/neovide/releases/download/0.17.5/neovide-windows-x86_64.zip) | 12.1 MiB | `native/win/x64` |
-| [Neovide-x86_64-apple-darwin.dmg](https://github.com/neovide/neovide/releases/download/0.17.5/Neovide-x86_64-apple-darwin.dmg) | 12.2 MiB | `native/darwin/x64` |
-| [neovide.AppImage](https://github.com/neovide/neovide/releases/download/0.17.5/neovide.AppImage) | 12.9 MiB | `other` |
-| [neovide.AppImage.zsync](https://github.com/neovide/neovide/releases/download/0.17.5/neovide.AppImage.zsync) | 45.3 KiB | `other` |
-| [neovide.msi](https://github.com/neovide/neovide/releases/download/0.17.5/neovide.msi) | 12.5 MiB | `other` |
+| [Neovide-aarch64-apple-darwin.dmg](https://github.com/neovide/neovide/releases/download/0.17.6/Neovide-aarch64-apple-darwin.dmg) | 9.3 MiB | `native/darwin/arm64` |
+| [neovide-linux-x86_64.tar.gz](https://github.com/neovide/neovide/releases/download/0.17.6/neovide-linux-x86_64.tar.gz) | 10.5 MiB | `native/linux/x64` |
+| [neovide-windows-x86_64.zip](https://github.com/neovide/neovide/releases/download/0.17.6/neovide-windows-x86_64.zip) | 9.6 MiB | `native/win/x64` |
+| [Neovide-x86_64-apple-darwin.dmg](https://github.com/neovide/neovide/releases/download/0.17.6/Neovide-x86_64-apple-darwin.dmg) | 9.8 MiB | `native/darwin/x64` |
+| [neovide.AppImage](https://github.com/neovide/neovide/releases/download/0.17.6/neovide.AppImage) | 10.7 MiB | `other` |
+| [neovide.AppImage.zsync](https://github.com/neovide/neovide/releases/download/0.17.6/neovide.AppImage.zsync) | 37.7 KiB | `other` |
+| [neovide.msi](https://github.com/neovide/neovide/releases/download/0.17.6/neovide.msi) | 10.1 MiB | `other` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for neovide lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:27:17Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:37:48Z._
