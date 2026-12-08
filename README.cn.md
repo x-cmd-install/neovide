@@ -14,11 +14,11 @@ x install neovide
 
 ## 代码洞察
 
-合计: **36,158** 行代码（覆盖前 5 种语言、共 **141** 个文件）。
+合计: **36,167** 行代码（覆盖前 5 种语言、共 **141** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 34,406 | 984 | 5,061 | 130 |
+| Rust | 34,415 | 984 | 5,063 | 130 |
 | Lua | 462 | 35 | 76 | 2 |
 | Toml | 292 | 3 | 18 | 6 |
 | Handlebars | 268 | 14 | 32 | 1 |
@@ -32,40 +32,40 @@ x install neovide
 
 ## 发布
 
-- **最新版本**: `0.17.6` (2026-12-01)
-- **最近提交**: 2026-12-01
+- **最新版本**: `0.17.7` (2026-12-06)
+- **最近提交**: 2026-12-06
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 15,328 · **Fork**: 648 · **开放 issue**: 2,235 · **贡献者**: 233
+- **Star**: 15,328 · **Fork**: 648 · **开放 issue**: 2,236 · **贡献者**: 233
 
 ## 累计统计
 
-- **发布数**: 40 · **已合并 PR**: 925 · **开放 PR**: 26 · **已关闭 issue**: 1980 · **开放 issue**: 255 · **提交数**: 1642
+- **发布数**: 41 · **已合并 PR**: 927 · **开放 PR**: 26 · **已关闭 issue**: 1982 · **开放 issue**: 254 · **提交数**: 1644
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 5 | 16 | 3 | 4 | 4 | 15 |
-| last60d | 2026-10-07 | 8 | 56 | 4 | 12 | 7 | 48 |
-| 90d | 2026-09-07 | 8 | 58 | 4 | 18 | 11 | 62 |
-| last180d | 2026-06-09 | 8 | 73 | 10 | 31 | 24 | 73 |
-| 360d | 2025-12-11 | 11 | 180 | 14 | 71 | 48 | 182 |
-| last720d | 2024-12-16 | 16 | 314 | 20 | 213 | 123 | 327 |
+| 30d | 2026-11-08 | 6 | 18 | 3 | 5 | 4 | 17 |
+| last60d | 2026-10-09 | 9 | 52 | 4 | 13 | 6 | 50 |
+| 90d | 2026-09-09 | 9 | 60 | 4 | 18 | 10 | 64 |
+| last180d | 2026-06-11 | 9 | 75 | 9 | 32 | 24 | 75 |
+| 360d | 2025-12-13 | 12 | 181 | 14 | 73 | 47 | 184 |
+| last720d | 2024-12-18 | 17 | 316 | 20 | 213 | 122 | 329 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [Neovide-aarch64-apple-darwin.dmg](https://github.com/neovide/neovide/releases/download/0.17.6/Neovide-aarch64-apple-darwin.dmg) | 9.3 MiB | `native/darwin/arm64` |
-| [neovide-linux-x86_64.tar.gz](https://github.com/neovide/neovide/releases/download/0.17.6/neovide-linux-x86_64.tar.gz) | 10.5 MiB | `native/linux/x64` |
-| [neovide-windows-x86_64.zip](https://github.com/neovide/neovide/releases/download/0.17.6/neovide-windows-x86_64.zip) | 9.6 MiB | `native/win/x64` |
-| [Neovide-x86_64-apple-darwin.dmg](https://github.com/neovide/neovide/releases/download/0.17.6/Neovide-x86_64-apple-darwin.dmg) | 9.8 MiB | `native/darwin/x64` |
-| [neovide.AppImage](https://github.com/neovide/neovide/releases/download/0.17.6/neovide.AppImage) | 10.7 MiB | `other` |
-| [neovide.AppImage.zsync](https://github.com/neovide/neovide/releases/download/0.17.6/neovide.AppImage.zsync) | 37.7 KiB | `other` |
-| [neovide.msi](https://github.com/neovide/neovide/releases/download/0.17.6/neovide.msi) | 10.1 MiB | `other` |
+| [Neovide-aarch64-apple-darwin.dmg](https://github.com/neovide/neovide/releases/download/0.17.7/Neovide-aarch64-apple-darwin.dmg) | 9.3 MiB | `native/darwin/arm64` |
+| [neovide-linux-x86_64.tar.gz](https://github.com/neovide/neovide/releases/download/0.17.7/neovide-linux-x86_64.tar.gz) | 10.5 MiB | `native/linux/x64` |
+| [neovide-windows-x86_64.zip](https://github.com/neovide/neovide/releases/download/0.17.7/neovide-windows-x86_64.zip) | 9.6 MiB | `native/win/x64` |
+| [Neovide-x86_64-apple-darwin.dmg](https://github.com/neovide/neovide/releases/download/0.17.7/Neovide-x86_64-apple-darwin.dmg) | 9.8 MiB | `native/darwin/x64` |
+| [neovide.AppImage](https://github.com/neovide/neovide/releases/download/0.17.7/neovide.AppImage) | 10.7 MiB | `other` |
+| [neovide.AppImage.zsync](https://github.com/neovide/neovide/releases/download/0.17.7/neovide.AppImage.zsync) | 37.7 KiB | `other` |
+| [neovide.msi](https://github.com/neovide/neovide/releases/download/0.17.7/neovide.msi) | 10.1 MiB | `other` |
 
 ## 改进这些数据
 
@@ -76,4 +76,4 @@ neovide 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T09:07:46Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:37:14Z._
