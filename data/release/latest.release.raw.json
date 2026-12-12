@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 9769248,
       "digest": "sha256:58c48de2d87d2ee396ee119d11b14e29259d9395cd609128613ce3fc2191be84",
-      "download_count": 2760,
+      "download_count": 3088,
       "created_at": "2026-12-06T20:03:10Z",
       "updated_at": "2026-12-06T20:03:11Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.7/Neovide-aarch64-apple-darwin.dmg"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10985464,
       "digest": "sha256:eafac9690af5949b196d6bd144fade968cda1847903031bb334ff19ccb9520ff",
-      "download_count": 120,
+      "download_count": 144,
       "created_at": "2026-12-06T20:03:10Z",
       "updated_at": "2026-12-06T20:03:11Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.7/neovide-linux-x86_64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10066234,
       "digest": "sha256:8197e69de0f667faad6fc56b18458bed2175e9217a8e88bd6551b170102fc615",
-      "download_count": 984,
+      "download_count": 1087,
       "created_at": "2026-12-06T20:03:10Z",
       "updated_at": "2026-12-06T20:03:11Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.7/neovide-windows-x86_64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 10227218,
       "digest": "sha256:10a2b79461e3f28fa8deffbfa11c9eb5a001c7843921f516156eb6364945f0a4",
-      "download_count": 376,
+      "download_count": 448,
       "created_at": "2026-12-06T20:03:10Z",
       "updated_at": "2026-12-06T20:03:11Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.7/Neovide-x86_64-apple-darwin.dmg"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 11225592,
       "digest": "sha256:a880059e974c0d87c43efb50ef250f9b51d6802067d3a614ad29af89370a7b07",
-      "download_count": 249,
+      "download_count": 286,
       "created_at": "2026-12-06T20:03:10Z",
       "updated_at": "2026-12-06T20:03:11Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.7/neovide.AppImage"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 38577,
       "digest": "sha256:e3d40166cb644e19c9269ddab82201f6f5d733c19514534f3003dd7ee2b69b00",
-      "download_count": 228,
+      "download_count": 272,
       "created_at": "2026-12-06T20:03:11Z",
       "updated_at": "2026-12-06T20:03:12Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.7/neovide.AppImage.zsync"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 10567680,
       "digest": "sha256:4fe77fd838bc7870e7e2eaa0a970b02863414a79cca3ba3c118c66c8ef7338f0",
-      "download_count": 1189,
+      "download_count": 1292,
       "created_at": "2026-12-06T20:03:11Z",
       "updated_at": "2026-12-06T20:03:12Z",
       "browser_download_url": "https://github.com/neovide/neovide/releases/download/0.17.7/neovide.msi"
