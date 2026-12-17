@@ -38,7 +38,7 @@ Total: **36,175** lines of code across **141** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 15,346 · **Forks**: 654 · **Open issues**: 2,240 · **Contributors**: 233
+- **Stars**: 15,348 · **Forks**: 654 · **Open issues**: 2,240 · **Contributors**: 233
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **36,175** lines of code across **141** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 6 | 17 | 5 | 4 | 7 | 15 |
-| last60d | 2026-10-17 | 9 | 47 | 5 | 13 | 9 | 48 |
-| 90d | 2026-09-17 | 9 | 60 | 6 | 18 | 12 | 64 |
-| last180d | 2026-06-19 | 9 | 75 | 10 | 33 | 23 | 75 |
-| 360d | 2025-12-21 | 12 | 180 | 16 | 73 | 50 | 184 |
-| last720d | 2024-12-26 | 17 | 309 | 22 | 207 | 123 | 320 |
+| 30d | 2026-11-17 | 6 | 15 | 5 | 3 | 7 | 15 |
+| last60d | 2026-10-18 | 9 | 47 | 5 | 13 | 9 | 48 |
+| 90d | 2026-09-18 | 9 | 60 | 6 | 18 | 12 | 64 |
+| last180d | 2026-06-20 | 9 | 75 | 10 | 33 | 23 | 75 |
+| 360d | 2025-12-22 | 12 | 179 | 16 | 73 | 49 | 184 |
+| last720d | 2024-12-27 | 17 | 308 | 22 | 207 | 123 | 320 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for neovide lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:18:03Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:54:54Z._
