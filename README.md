@@ -14,11 +14,11 @@ x install neovide
 
 ## Code insight
 
-Total: **36,205** lines of code across **141** files in the top 5 languages.
+Total: **36,227** lines of code across **141** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 34,453 | 988 | 5,073 | 130 |
+| Rust | 34,475 | 988 | 5,081 | 130 |
 | Lua | 462 | 35 | 76 | 2 |
 | Toml | 292 | 3 | 18 | 6 |
 | Handlebars | 268 | 14 | 32 | 1 |
@@ -33,27 +33,27 @@ Total: **36,205** lines of code across **141** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-12-06)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 15,390 · **Forks**: 665 · **Open issues**: 2,245 · **Contributors**: 237
+- **Stars**: 15,388 · **Forks**: 665 · **Open issues**: 2,245 · **Contributors**: 238
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 932 · **Open PRs**: 29 · **Closed issues**: 1990 · **Open issues**: 255 · **Commits**: 1649
+- **Releases**: 41 · **Merged PRs**: 934 · **Open PRs**: 30 · **Closed issues**: 1990 · **Open issues**: 255 · **Commits**: 1651
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 6 | 5 | 3 | 5 | 7 |
-| last60d | 2026-11-01 | 7 | 31 | 7 | 12 | 9 | 28 |
-| 90d | 2026-10-02 | 9 | 62 | 8 | 16 | 12 | 67 |
-| last180d | 2026-07-04 | 9 | 78 | 11 | 35 | 24 | 79 |
-| 360d | 2026-01-05 | 12 | 181 | 17 | 74 | 48 | 186 |
-| last720d | 2025-01-10 | 16 | 302 | 22 | 200 | 116 | 313 |
+| 30d | 2026-12-02 | 2 | 8 | 6 | 3 | 5 | 9 |
+| last60d | 2026-11-02 | 7 | 30 | 8 | 12 | 9 | 30 |
+| 90d | 2026-10-03 | 9 | 64 | 9 | 16 | 12 | 69 |
+| last180d | 2026-07-05 | 9 | 80 | 12 | 35 | 24 | 81 |
+| 360d | 2026-01-06 | 12 | 183 | 18 | 74 | 48 | 188 |
+| last720d | 2025-01-11 | 16 | 304 | 23 | 198 | 116 | 315 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for neovide lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:14:35Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:33:51Z._
